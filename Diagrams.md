@@ -24,7 +24,6 @@ Translator->ReversoContext:selected text\nnoReversoContext!=true
 ReversoContext->SpeechSynthesizer:by **Alt
 ReversoContext->Translator:by **Ctrl**\nnoReversoContext=true
 ```
-/Users/filimo/Downloads/ReaderTranslator-SelectedText.jpg
 
 
 
