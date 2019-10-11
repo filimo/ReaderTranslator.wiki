@@ -1,6 +1,6 @@
 [Diagrams for documentation](https://gist.github.com/rodneyrehm/40e7946c0cff68a31cea#diagrams-for-documentation)
 
-https://sequencediagram.org
+Put code below into https://sequencediagram.org
 ```
 title This is a title 
 
