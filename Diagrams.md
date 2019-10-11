@@ -1,6 +1,6 @@
 [Diagrams for documentation](https://gist.github.com/rodneyrehm/40e7946c0cff68a31cea#diagrams-for-documentation)
 
-<img src="https://github.com/filimo/ReaderTranslator/blob/master/files/diagram-selected-text.jpg" height="300">
+<img src="https://github.com/filimo/ReaderTranslator/blob/master/files/diagram-selected-text.jpg" height="500">
 
 Put code below into https://sequencediagram.org
 ```
