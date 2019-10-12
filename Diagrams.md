@@ -1,4 +1,4 @@
-[makup] https://github.com/github/markup#github-markup
+[GitHub Makeup](https://github.com/github/markup#github-markup)
 [Diagrams for documentation](https://gist.github.com/rodneyrehm/40e7946c0cff68a31cea#diagrams-for-documentation)
 
 <img src="https://github.com/filimo/ReaderTranslator/blob/master/files/diagram-selected-text.jpg" height="500">
