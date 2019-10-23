@@ -14,7 +14,7 @@
 
 ## Important
 If you want to translate selected text from Safari you should enable ReaderTranslatorSafari extension in Safari preferences
-![](files/important_1.png)
+![](https://github.com/filimo/ReaderTranslator/blob/master/files/important_1.png)
 
 ## Base idea
 
